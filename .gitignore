@@ -1,0 +1,31 @@
+# Backups
+*.bak
+*.bak-*
+*.backup
+*~
+
+# Runtime files and logs
+*.log
+*.pid
+*.sock
+*.socket
+
+# Local configuration and secrets
+.env
+.env.*
+*.cookie
+*.key
+*.pem
+
+# Databases and generated data
+*.sqlite
+*.sqlite3
+*.db
+data/
+logs/
+
+# Build and temporary files
+build/
+tmp/
+temp/
+*.pre-git
